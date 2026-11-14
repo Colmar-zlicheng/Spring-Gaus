@@ -100,11 +100,11 @@ The code and model provided herein are available for usage as specified in the [
 ## :earth_asia: Citation
 
 ```bibtex
-@article{zhong2024springgaus,
-    title     = {Reconstruction and Simulation of Elastic Objects with Spring-Mass 3D Gaussians},
-    author    = {Zhong, Licheng and Yu, Hong-Xing and Wu, Jiajun and Li, Yunzhu},
-    journal   = {European Conference on Computer Vision (ECCV)},
-    year      = {2024}
+@inproceedings{zhong2024springgaus,
+    title       = {Reconstruction and Simulation of Elastic Objects with Spring-Mass 3D Gaussians},
+    author      = {Zhong, Licheng and Yu, Hong-Xing and Wu, Jiajun and Li, Yunzhu},
+    booktitle   = {European Conference on Computer Vision (ECCV)},
+    year        = {2024}
 }
 ```
 
